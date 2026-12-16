@@ -1,45 +1,20 @@
 {
-  "at": "2026-12-15T18:50:00Z",
+  "at": "2026-12-16T15:53:00Z",
   "etat": "pret",
-  "titre": "Prêt pour demain",
-  "detail": "Environ 60 mails dès 8 h, un toutes les 10 min",
-  "envoyes": 0,
+  "titre": "Envois du jour faits",
+  "detail": "39 mails partis, le dernier à 16 h 50",
+  "envoyes": 39,
   "objectif": 60,
-  "stock": 318,
-  "reecrire": 108,
+  "stock": 331,
+  "reecrire": 0,
   "bloques": 0,
-  "relire": "https://claude.ai/artifact/KA5U5EYBxo7Pv6NWCwuxWq",
+  "relire": "",
   "piloter": "https://claude.ai/code/session_01QWqgMphAphs6Kud8EguY36",
   "etapes": [
-    {
-      "titre": "Relecture",
-      "note": "80 mails à relire avant 8 h",
-      "etat": "afaire",
-      "lien": "https://claude.ai/artifact/KA5U5EYBxo7Pv6NWCwuxWq"
-    },
-    {
-      "titre": "Réécriture",
-      "note": "108 mails refusés, cette nuit à 1 h",
-      "etat": "prevu",
-      "lien": ""
-    },
-    {
-      "titre": "Envoi mercredi",
-      "note": "Environ 60 mails dès 8 h",
-      "etat": "prevu",
-      "lien": ""
-    },
-    {
-      "titre": "Stock audité",
-      "note": "318 mails prêts",
-      "etat": "ok",
-      "lien": ""
-    },
-    {
-      "titre": "Contrôles",
-      "note": "Aucun mail bloqué",
-      "etat": "ok",
-      "lien": ""
-    }
+    {"titre": "Bascule serveur", "note": "Paquet prêt, attend ton feu vert", "etat": "afaire", "lien": ""},
+    {"titre": "Mot de passe", "note": "Changer celui du serveur", "etat": "afaire", "lien": ""},
+    {"titre": "Envoi jeudi", "note": "Reprise dès 8 h, sur le PC", "etat": "prevu", "lien": ""},
+    {"titre": "Mails planifiés", "note": "331 en attente d'envoi", "etat": "ok", "lien": ""},
+    {"titre": "Déjà envoyés", "note": "105 au total, 4 rejetés", "etat": "ok", "lien": ""}
   ]
 }

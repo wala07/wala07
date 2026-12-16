@@ -73,7 +73,7 @@ widget = {
     const small = f === "small", medium = f === "medium", xl = f === "extraLarge", tall = !small && !medium;
     const e = ETATS[s.etat] || { mot: "En attente", color: MUTED, icon: "hourglass" };
     const titre = s.at ? s.titre || e.mot : "Pas encore de données";
-    const old = s.at > 0 && ctx.now - s.at > DAY;
+    const old = s.at > 0 && ctx.now - s.at > 3 * 3600000;   // plus de 3 h sans nouvelles du PC : on montre l'âge des données
     const m = mainOf(s);
     const root = { containerBackground: { linear: [GROUND, GROUND] }, tint: ACCENT, color: INK, lineGap: 3, padding: 4, ...FULL, align: "leading", spacing: 0 };
     const age = z => [second("Données", z, { fixedSize: true }), Text({ date: s.at, style: "relative", font: z, color: GRAY, lineLimit: 1, ...LEFT })];
@@ -112,10 +112,9 @@ widget = {
       return HStack({ ...root, spacing: 16, align: "top" },
         VStack({ align: "leading", spacing: 0, width: colW, maxHeight: "infinity" },
           t(e.mot, 15, "semibold", { color: e.color, ...LEFT }),
-          HStack({ spacing: 6, align: "baseline", padding: { top: 2 }, ...LEFT },
-            t(s.envoyes == null ? "—" : s.envoyes + "/" + s.objectif, 28, "bold", { contentTransition: "numericText", accentable: true, fixedSize: true }),
-            second("envoyés", 15, LEFT)),
-          VStack({ padding: { top: 8 } }, bar(s, colW, e, 8)),
+          t(s.envoyes == null ? "—" : s.envoyes + "/" + s.objectif, 28, "bold", { contentTransition: "numericText", accentable: true, padding: { top: 2 }, ...LEFT }),
+          second("mails envoyés", 13, LEFT),
+          VStack({ padding: { top: 6 } }, bar(s, colW, e, 8)),
           Spacer({ minLength: 0 }),
           mainLink(m, { margin: { leading: -4, bottom: -4 } })),
         VStack({ width: ctx.width - 40 - colW - 16, maxHeight: "infinity" }, steps(H - 40, "", 13, 49, false))); }

@@ -1,1 +1,26 @@
-{"skill": "ed2b0485.fe589436", "harness": "1.1", "name": "Suivi prospection", "prompt": "Un widget de suivi de ma prospection MASKAI qui tourne sur Claude Code : voir où en est l'envoi des mails, pouvoir la lancer et la débloquer depuis le widget.", "look": {"level": 2, "style": "Carte sobre", "idea": "Où en est l'envoi de mes mails de prospection", "hero": "Mails envoyés sur l'objectif du jour, avec une barre", "archetype": "number", "palette": "carte blanche, encre noire, accent bleu, vert ambre rouge pour les états", "type": "default"}, "hosts": [], "location": false, "settings": [], "connector": null, "feed": true, "updates": [{"kind": "chat", "origin": "inferred"}]}
+{
+ "skill": "90c5cee9.3fc4255a",
+ "harness": "1.1",
+ "name": "Suivi prospection",
+ "prompt": "Un widget de suivi de ma prospection MASKAI qui tourne sur Claude Code : voir où en est l'envoi des mails, pouvoir la lancer et la débloquer depuis le widget.",
+ "look": {
+  "level": 2,
+  "style": "Carte sobre",
+  "idea": "Où en est l'envoi de mes mails de prospection",
+  "hero": "Mails envoyés sur l'objectif du jour, avec une barre",
+  "archetype": "number",
+  "palette": "carte blanche, encre noire, accent bleu, vert ambre rouge pour les états",
+  "type": "default"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "inferred"
+  }
+ ]
+}
